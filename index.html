@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!-- Title shown in browser tab -->
+  <title>Personnel Directory</title>
+
+  <!-- Linking external CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Main container of whole page -->
+<div class="container">
+
+  <!-- Page heading -->
+  <h1>Personnel Directory</h1>
+
+  <!-- Small subtitle -->
+  <p class="subtitle">Manage your team members</p>
+
+  <!-- Form card (box that holds the form) -->
+  <div class="form-card">
+
+    <!-- Form to add new member -->
+    <form id="memberForm">
+
+      <!-- Grid layout for inputs -->
+      <div class="grid">
+
+        <!-- Name input -->
+        <div>
+          <input type="text" id="name" placeholder="Full Name *">
+          <!-- Error message for name -->
+          <span class="error" id="nameError"></span>
+        </div>
+
+        <!-- Email input -->
+        <div>
+          <input type="text" id="email" placeholder="Email *">
+          <!-- Error message for email -->
+          <span class="error" id="emailError"></span>
+        </div>
+
+        <!-- Mobile number input -->
+        <div>
+          <input type="text" id="mobile" placeholder="Mobile No *">
+          <!-- Error message for mobile -->
+          <span class="error" id="mobileError"></span>
+        </div>
+
+        <!-- Department dropdown -->
+        <div>
+          <select id="department">
+            <option value="">Department select *</option>
+            <option>Development</option>
+            <option>Design</option>
+            <option>HR</option>
+            <option>Marketing</option>
+          </select>
+          <!-- Error message -->
+          <span class="error" id="departmentError"></span>
+        </div>
+
+        <!-- Position dropdown (full width) -->
+        <div class="full">
+          <select id="position">
+            <option value="">Position select *</option>
+            <option>Software Engineer</option>
+            <option>Product Designer</option>
+            <option>Manager</option>
+          </select>
+          <!-- Error message -->
+          <span class="error" id="positionError"></span>
+        </div>
+
+      </div>
+
+      <!-- Skills section -->
+      <label class="label">Skills</label>
+
+      <!-- Checkbox options -->
+      <div class="skills">
+        <label><input type="checkbox" value="HTML"> HTML</label>
+        <label><input type="checkbox" value="CSS"> CSS</label>
+        <label><input type="checkbox" value="JS"> JS</label>
+        <label><input type="checkbox" value="Node"> Node</label>
+        <label><input type="checkbox" value="React"> React</label>
+      </div>
+
+      <!-- Error for skills -->
+      <span class="error" id="skillsError"></span>
+
+      <!-- Status section -->
+      <label class="label">Status</label>
+
+      <!-- Radio buttons (only one can be selected) -->
+      <div class="status">
+        <label><input type="radio" name="status" value="Active"> Active</label>
+        <label><input type="radio" name="status" value="Inactive"> Inactive</label>
+      </div>
+
+      <!-- Error for status -->
+      <span class="error" id="statusError"></span>
+
+      <!-- Submit button -->
+      <button type="submit" id="submitBtn" class="btn">
+        Add Member
+      </button>
+
+    </form>
+
+  </div>
+
+  <!-- Search input (calls searchMember function on typing) -->
+  <input 
+    type="text" 
+    id="search" 
+    placeholder="Search by name..." 
+    onkeyup="searchMember()" 
+    class="search"
+  >
+
+  <!-- Table to display members -->
+  <table>
+
+    <!-- Table header -->
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Mobile</th>
+        <th>Department</th>
+        <th>Position</th>
+        <th>Skills</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <!-- Table body (data will be added using JS) -->
+    <tbody id="tableBody"></tbody>
+
+  </table>
+
+</div>
+
+<!-- DELETE CONFIRMATION MODAL (popup) -->
+<div id="modal" class="modal">
+
+  <div class="modal-box">
+    <!-- Message -->
+    <p>Are you sure you want to delete this member?</p>
+
+    <!-- Confirm delete -->
+    <button onclick="confirmDelete()" class="btn">Yes</button>
+
+    <!-- Cancel delete -->
+    <button onclick="closeModal()" class="btn cancel">Cancel</button>
+  </div>
+
+</div>
+
+<!-- Linking JavaScript file -->
+<script src="script.js"></script>
+
+</body>
+</html>

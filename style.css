@@ -1,0 +1,176 @@
+ /* sets the page font background adds the spacing  */
+ body{
+font-family:Arial;
+background:linear-gradient(to right,#e9f2ff,#d7e8ff);
+margin:0;
+}
+
+/* ceters the main area content and keeps size/width consistent */
+
+.container{
+width:900px;
+margin:auto;
+margin-top:40px;
+text-align:center;
+}
+
+/* gray sub-tags are used under headings */
+
+.subtitle{
+color:#777;
+margin-bottom:20px;
+}
+
+/* styles for labels */
+
+.label{
+display:block;
+text-align:left;
+margin-top:10px;
+}
+
+/* the white card background that holds the form bg color  */
+
+.form-card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+margin-bottom:20px;
+}
+
+/* creates two columns for input fields  */
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+}
+
+/* making elements filling both the columns */
+
+.full{
+grid-column:span 2;
+}
+
+/* styling for text boxes and inputs */
+
+input,select{
+width:100%;
+padding:10px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+/* layout for the checkbox field */
+
+.skills{
+display:flex;
+gap:4px;
+margin:10px 0;
+}
+
+/* layout for the radio button status field  */
+.status{
+display:flex;
+gap:20px;
+margin-bottom:10px;
+}
+
+/* add member and update member button styling */
+.btn{
+background:#3b82f6;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:6px;
+cursor:pointer;
+}
+/* styling for the search bar */
+
+.search{
+width:100%;
+max-width: 100%;
+padding: 20px;
+margin:15px 0;
+border:1px solid #ccc;
+border-radius:6px;
+box-sizing:border-box;
+height: 2px;
+}
+
+/* main data display layouts for main table */
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+border-radius:10px;
+overflow:hidden;
+height: 3px;
+}
+
+/* table header styling */
+th{
+background:#3b82f6;
+color:white;
+padding:12px;
+}
+/* styling and row separations  */
+td{
+padding:10px;
+border-bottom:1px solid #eee;
+}
+/* align section btn side bt side */
+.action{
+display:flex;
+gap:5px;
+justify-content:center;
+}
+
+/* table action btn */
+
+.edit{
+background:#22c55e;
+color:white;
+border:none;
+padding:5px 10px;
+border-radius:4px;
+}
+
+.delete{
+background:#ef4444;
+color:white;
+border:none;
+padding:5px 10px;
+border-radius:4px;
+}
+
+/* error message styling */
+.error{
+color:red;
+font-size:12px;
+display:block;
+text-align:left;
+margin-top: 3px;
+}
+
+.modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.4);
+justify-content:center;
+align-items:center;
+}
+/* actual white bx inside modal */
+
+.modal-box{
+background:white;
+padding:20px;
+border-radius: 10px;
+}
+
+
